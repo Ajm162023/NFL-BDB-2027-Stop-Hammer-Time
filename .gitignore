@@ -1,0 +1,16 @@
+# Competition data and anything built from it must not be committed (Kaggle rules; CC BY-NC 4.0).
+data/
+data_parquet/
+data_external/
+work/
+logs/
+*.parquet
+*.csv
+*.tgz
+*.zip
+cards/explorer_*.json
+*.ipynb
+# Python
+__pycache__/
+*.pyc
+.env
