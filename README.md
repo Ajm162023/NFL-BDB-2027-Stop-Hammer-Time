@@ -4,7 +4,7 @@
 By Alex Maggard. Open track submission for the 2027 NFL Big Data Bowl (theme: Combine to NFL Performance).
 
 - **Writeup:** [Kaggle writeup](https://www.kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/click-and-close), with a copy in [`writeup/writeup.md`](writeup/writeup.md)
-- **Notebook:** [Kaggle notebook](TODO-add-kaggle-notebook-link). It rebuilds every number, test and figure from the competition files.
+- **Notebook:** [Kaggle notebook](https://www.kaggle.com/code/alexmaggard/notebookdbc8856b32/notebook). It rebuilds every number, test and figure from the competition files.
 
 ![Player cards](writeup/figures/figure6_player_cards.png)
 
